@@ -1,5 +1,6 @@
 """Extract one target-pace request and pass complete inputs to the calculator."""
 
+
 from typing import Literal
 
 from openai import OpenAI

@@ -4,6 +4,7 @@ Pass the unrounded seconds per kilometre from calculate_pace directly to
 calculate_finish_time. Use format_pace and format_time only for display.
 """
 
+
 import math
 
 __all__ = ["calculate_pace", "calculate_finish_time", "format_pace", "format_time"]

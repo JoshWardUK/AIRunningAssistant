@@ -21,3 +21,4 @@ def finish_time(distance_m: float, pace_s_per_km: float) -> str:
     return format_time(calculate_finish_time(distance_m, pace_s_per_km))
 
 TOOLS = [goal_pace, finish_time]
+
