@@ -1,6 +1,5 @@
 """Create an OpenAI SDK client that sends requests to OpenRouter."""
 
-
 import os
 
 from openai import OpenAI
